@@ -723,3 +723,72 @@ a.report-link:hover { background: var(--accent); color: var(--paper); }
   .report-no { grid-column: 1 / -1; }
   .report-main { grid-column: 1 / -1; }
 }
+
+/* ===== Multi-page additions (2026-12): page titles, breadcrumbs, link cards, FAQ, CTA ===== */
+.sec-head h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.9rem, 3.4vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 10px 0 0;
+}
+.sec-sub { margin-top: 10px; font-size: 0.92rem; color: var(--muted); }
+.crumbs { background: var(--paper-2); border-bottom: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
+.crumbs .wrap { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 12px; }
+.crumbs a:hover { color: var(--accent); }
+.crumbs [aria-current] { color: var(--ink); }
+.text-link { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.pillar .more, .link-card .more {
+  margin-top: 12px; font-size: 0.88rem; font-weight: 500; color: var(--accent);
+}
+.pillar .more::after, .link-card .more::after, .quick-links a::after { content: " →"; }
+.link-cards { display: grid; gap: 16px; }
+@media (min-width: 760px) { .link-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.link-card {
+  border: 1px solid var(--line); background: var(--paper); padding: 22px 22px 24px;
+  display: grid; gap: 8px; align-content: start; transition: border-color 0.2s;
+}
+.link-card:hover { border-color: var(--accent); }
+.link-card .mono { color: var(--accent); font-size: 0.7rem; }
+.link-card h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; color: var(--ink); }
+.link-card p { font-size: 0.92rem; color: var(--muted); line-height: 1.65; }
+.quick-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 32px; border-top: 1px solid var(--ink); }
+@media (min-width: 720px) { .quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.quick-links a { display: flex; gap: 14px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-weight: 500; }
+.quick-links a:hover { color: var(--accent); }
+.quick-links .mono { color: var(--accent); font-size: 0.7rem; min-width: 7.5em; }
+@media (min-width: 1100px) { .steps.three { grid-template-columns: repeat(3, 1fr); } }
+.press a.title:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.press .mono { min-width: 6.5em; }
+.faq { border-top: 1px solid var(--ink); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item summary {
+  cursor: pointer; list-style: none; padding: 18px 32px 18px 0; position: relative;
+  font-weight: 600; color: var(--ink); font-size: 1.02rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 4px; top: 16px; color: var(--accent); font-size: 1.2rem; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-a { padding: 0 0 20px; color: var(--muted); max-width: 44em; }
+.takeaways { margin: 0; padding: 0 0 0 18px; display: grid; gap: 10px; color: var(--text); max-width: 44em; }
+.takeaways strong { color: var(--ink); }
+.note-box { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 14px 18px; font-size: 0.92rem; color: var(--text); }
+.company { margin-top: -8px; }
+.cta-band { background: var(--hero-bg); color: var(--on-ink); }
+.cta-band .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-block: clamp(48px, 7vw, 80px); }
+.cta-band .statement { color: var(--on-ink); }
+.cta-band .statement em { color: var(--hero-accent); }
+.footer-cols { display: grid; gap: 16px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; }
+.footer-links a { color: var(--on-ink); }
+.footer-links a:hover { color: var(--hero-accent); }
+/* Small screens: the menu becomes a scrollable row under the logo instead of hiding. */
+@media (max-width: 900px) {
+  .site-header .wrap { height: auto; flex-wrap: wrap; padding-block: 12px 0; gap: 8px 24px; }
+  .nav { width: 100%; overflow-x: auto; gap: 20px; padding-bottom: 10px; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a:not(.nav-cta) { display: inline-block; white-space: nowrap; }
+  .nav .nav-cta { white-space: nowrap; padding: 4px 12px; }
+}
