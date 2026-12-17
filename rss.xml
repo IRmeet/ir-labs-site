@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>아이알랩스(IR Labs) 인사이트</title>
+  <link>https://www.irlabs.co.kr/</link>
+  <description>아이알랩스(IR Labs)의 IR 리서치·칼럼과 자문 프로그램 소식</description>
+  <language>ko</language>
+  <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <atom:link href="https://www.irlabs.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
+
+  <!-- 새 글을 올리면 이 줄 바로 아래에 <item> 블록을 하나 더 추가하고, 위 lastBuildDate 날짜도 바꿔주세요 -->
+
+  <item>
+    <title>Peer 선정이 공모가를 바꾼다: IPO 밸류에이션 포지셔닝</title>
+    <link>https://www.irlabs.co.kr/insights/peer-valuation-positioning/</link>
+    <guid>https://www.irlabs.co.kr/insights/peer-valuation-positioning/</guid>
+    <description>같은 회사도 어떤 Peer와 비교되느냐에 따라 멀티플과 공모가가 달라집니다. 아이알랩스(IR Labs)가 쓰는 Peer Set 설계부터 공모가 논리까지 밸류에이션 포지셔닝 6단계.</description>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+
+  <item>
+    <title>언론 보도: 아이알랩스(IR Labs) 출범 기사 모음</title>
+    <link>https://www.irlabs.co.kr/news/</link>
+    <guid>https://www.irlabs.co.kr/news/</guid>
+    <description>아이알랩스(IR Labs) 출범 관련 언론 보도 모음. 뉴스핌, 서울경제TV, 이데일리, 핀포인트뉴스, 데일리포스트, 벤처스퀘어 등.</description>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+
+  <item>
+    <title>상장사 IR 자문</title>
+    <link>https://www.irlabs.co.kr/programs/listed-company-ir/</link>
+    <guid>https://www.irlabs.co.kr/programs/listed-company-ir/</guid>
+    <description>아이알랩스(IR Labs)의 상장사 IR: 연간 IR 전략, 실적발표 자료와 IR Book, NDR·애널리스트 커버리지, 밸류업 공시, 주주총회·행동주의 대응까지 연간 자문합니다.</description>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+
+  <item>
+    <title>Financial PR 자문</title>
+    <link>https://www.irlabs.co.kr/programs/financial-pr/</link>
+    <guid>https://www.irlabs.co.kr/programs/financial-pr/</guid>
+    <description>아이알랩스(IR Labs)의 Financial PR: Message House로 IR과 PR을 하나의 메시지로, 실적·공시 연계 보도자료, 경영진 미디어 트레이닝, 경영권·위기 커뮤니케이션.</description>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+
+  <item>
+    <title>IPO IR·PR 자문</title>
+    <link>https://www.irlabs.co.kr/programs/ipo-ir-pr/</link>
+    <guid>https://www.irlabs.co.kr/programs/ipo-ir-pr/</guid>
+    <description>아이알랩스(IR Labs)의 IPO IR·PR: Equity Story와 Peer 밸류에이션, Pre-IPO 투자자 관리, IR Book과 수요예측 피드백, 상장 전후 PR, 상장 후 Re-rating까지.</description>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+  </item>
+</channel>
+</rss>
